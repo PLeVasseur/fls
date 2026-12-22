@@ -23,21 +23,6 @@ wrapped inside a :t:`macro invocation` of
 :t:`macro` :std:`core::arch::global_asm`, or
 :t:`macro` :std:`core::arch::naked_asm`.
 
-:dp:`fls_helnk2iz8qhp`
-:t:`Inline assembly` is available on the following architectures:
-
-* :dp:`fls_vanmt2dv7hzd`
-  AArch64
-
-* :dp:`fls_g8fuy1qnebxe`
-  ARM
-
-* :dp:`fls_2n9el98anp8c`
-  RISC-V
-
-* :dp:`fls_pnoh31rvu9a6`
-  x86 and x86-64
-
 .. _fls_j9l8wn6wgm06:
 
 Registers
@@ -814,17 +799,17 @@ depend on the architecture and the target feature in effect, as follows:
      - x86
      - ``xmm_reg``
      - ``sse``
-     - :c:`i32`, :c:`f32`, :c:`i64`, :c:`f64`
+     - :c:`i32`, :c:`f32`, :c:`i64`, :c:`f64`, :c:`i128`
    * - :dp:`fls_b1xi3u9k4pdl`
      - x86
      - ``ymm_reg``
      - ``avx``
-     - :c:`i32`, :c:`f32`, :c:`i64`, :c:`f64`
+     - :c:`i32`, :c:`f32`, :c:`i64`, :c:`f64`, :c:`i128`
    * - :dp:`fls_i9ds6724tv20`
      - x86
      - ``zmm_reg``
      - ``avx512f``
-     - :c:`i32`, :c:`f32`, :c:`i64`, :c:`f64`
+     - :c:`i32`, :c:`f32`, :c:`i64`, :c:`f64`, :c:`i128`
    * - :dp:`fls_trldyekxxlzx`
      - x86-32
      - ``reg``
@@ -991,9 +976,7 @@ the :t:`[assembly instruction]s` are treated as concatenated into a single
 :t:`string literal`, with character 0x0A (new line) between them.
 
 :dp:`fls_u8lifqig90gq`
-The set of memory locations that an :t:`assembly code block` is allowed to
-read and write are the same as those for an :t:`external function`, excluding
-the memory locations that are private to the :t:`assembly code block`.
+The set of memory locations that an :t:`assembly code block` is allowed to read and write are the same as those for an :t:`external block function`, excluding the memory locations that are private to the :t:`assembly code block`.
 
 :dp:`fls_lfeun3er5sc9`
 A tool is not required to guarantee that an :t:`assembly code block` appears

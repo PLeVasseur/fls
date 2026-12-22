@@ -49,7 +49,16 @@ Scope
 :dp:`fls_srdq4mota5pr`
 This document specifies the form and meaning of programs written in the 2021 Edition of the
 Rust programming language, as implemented by the Rust compiler (:t:`rustc`),
-version |spec_version|.
+version |spec_version|, on 32-bit and 64-bit variants of the following CPU architectures:
+
+* :dp:`fls_N6NXrg6xLEyg`
+  ARM
+* :dp:`fls_6WDh9PJMWNRB`
+  RISC-V
+* :dp:`fls_ITSfjflgvoYy`
+  x86
+
+:dp:`fls_a9rZiZDGXEna`
 It documents the current understanding for the purposes of
 compiler validation. As such, given any doubt, it prefers documenting behavior
 of :t:`rustc` over claiming correctness as a specification.
@@ -214,7 +223,7 @@ its interactions with its external environment. The following are defined as
 external interactions:
 
 * :dp:`fls_gu3331rmv2ho`
-  Any call to an :t:`external function`,
+  Any call to an :t:`external block function`,
 
 * :dp:`fls_AR8ZIYlDRSNs`
   Any interaction with an :t:`external static`,

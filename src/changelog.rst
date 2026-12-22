@@ -19,6 +19,443 @@ with the change that has been applied due to it.
    just the language changes that had an impact to the FLS. See the `release
    notes`_ for a full list of changes.
 
+Language changes in Rust 1.100.0
+--------------------------------
+
+- `Stabilize never type <https://github.com/rust-lang/rust/pull/155499>`_
+
+- `Lint against repeated #[repr(..)] attributes <https://github.com/rust-lang/rust/pull/157036>`_
+
+- `Stabilize extern "custom" <https://github.com/rust-lang/rust/pull/158504>`_
+
+- `Extend dropping_references, dropping_copy_types and undropped_manually_drops lints to drop_in_place <https://github.com/rust-lang/rust/pull/160229>`_
+
+- `Unfulfilled_lint_expectations no longer fires on #[expect(dead_code)] inside code that is covered by a dead parents' diagnostic <https://github.com/rust-lang/rust/pull/161005>`_
+
+- `Turn the error for repr(align) fields in a repr(packed) type into a (deny-by-default) lint, aligned_fields_in_packed <https://github.com/rust-lang/rust/pull/162160>`_
+
+- `volatile: allow accesses to non-AM memory to trap <https://github.com/rust-lang/rust/pull/160564>`_
+
+FLS maintenance
+---------------
+
+Specify supported CPU architectures:
+
+- Changed syntax: :s:`FeatureList`
+
+- New sections:
+
+  - :ref:`fls_2DUz5BTGjtnj`
+
+  - :ref:`fls_EysBVZQZxgso`
+
+  - :ref:`fls_PefrSTA3llvz`
+
+- Removed paragraphs:
+
+  - :p:`fls_91b7nd6qslsb`
+  - :p:`fls_helnk2iz8qhp`
+  - :p:`fls_vanmt2dv7hzd`
+  - :p:`fls_g8fuy1qnebxe`
+  - :p:`fls_2n9el98anp8c`
+  - :p:`fls_pnoh31rvu9a6`
+
+Add ``~`` (tilde) as punctuation:
+
+- Changed syntax: :s:`Punctuation`
+
+- Changed paragraph: :p:`fls_8fv63w6f4udl`
+
+- New paragraph: :p:`fls_2NsO0ukGQ8Zx`
+
+Add ``raw`` as a weak keyword:
+
+- Changed syntax: :s:`WeakKeyword`
+
+- New paragraph: :p:`fls_lJbhMZvQcuQh`
+
+Improve explanations for :t:`memory size` and the related limits, changing these paragraphs:
+
+- :p:`fls_B5cmkWfD5GNt`
+- :p:`fls_uhwpuv6cx4ip`
+- :p:`fls_xuuFKmm181bs`
+
+Fix the broken links to the declaration of ``PrintOnDrop``:
+
+- New paragraph: :p:`fls_c9CzyanZBswd`
+
+- Changed paragraphs:
+
+  - :p:`fls_29y59x8bmw75`
+  - :p:`fls_oe8l81y0wnao`
+
+Specify the whitespace that a string continuation consumes:
+
+- Changed paragraph: :p:`fls_wawtu6j3fiqn`
+
+Allow underscores in Unicode escapes:
+
+- Changed paragraph: :p:`fls_5v9gx22g5wPm`
+
+Fix the construction, legality, and :t:`resolution` of :t:`[import path prefix]es` and :t:`[simple import path]s` (including :t:`[glob import]s`, leading :t:`[namespace qualifier]s`, :t:`[nesting import]s` without nested :t:`[use import]s`, :t:`renaming`, and trailing :t:`keyword` ``self``), and clarify :t:`external prelude` rules and :t:`shadowing`:
+
+- Changed glossary entry: :t:`nesting import`
+
+- Changed paragraphs:
+
+  - :p:`fls_atvnwly4w8g2`
+  - :p:`fls_WAA4WmohGu6T`
+  - :p:`fls_gAWsqibl4GLq`
+  - :p:`fls_IPYvldMqduf4`
+  - :p:`fls_2UyFcB6Our1v`
+  - :p:`fls_irdKqoYzBM0M`
+  - :p:`fls_MOXId37fcNPY`
+  - :p:`fls_JHU0ersYB6eL`
+  - :p:`fls_90hQvSh7Bfyg`
+  - :p:`fls_yY58pFpkig9o`
+  - :p:`fls_ldr7tsuqw34s`
+  - :p:`fls_iNUBX5fJAI1N`
+  - :p:`fls_RUiFQ17bmRLt`
+  - :p:`fls_sUhnfV62HJrb`
+  - :p:`fls_QGdeRTe0H1Uc`
+  - :p:`fls_aam34hsRmKU2`
+  - :p:`fls_ob0riinmitkl`
+  - :p:`fls_7vz5n3x6jo1s`
+
+- New paragraphs:
+
+  - :p:`fls_H1hL5ogQjruY`
+  - :p:`fls_ZTDNlERRToGG`
+  - :p:`fls_zth1OR1dU4q6`
+  - :p:`fls_um11qonx6ncy`
+  - :p:`fls_Z2B0tUmym1gV`
+  - :p:`fls_BMtRtjJ7gBKT`
+  - :p:`fls_UZHHtqJ0ekju`
+  - :p:`fls_b8q44tjwep3r`
+  - :p:`fls_wepu968zqqaw`
+
+- Removed paragraphs:
+
+  - :p:`fls_ar03D5rxjzy0`
+  - :p:`fls_bATFGtxjKq0B`
+
+Language changes in Rust 1.99.0
+-------------------------------
+
+- `Add allow-by-default 'raw_borrows_via_references' lint that checks for references that decay immediately into raw borrows <https://github.com/rust-lang/rust/pull/138230>`_
+
+  - Lints are outside the scope of the FLS
+
+- `Extend 'unconditional_panic' lint to function calls that panic when the chunks/windows size is zero <https://github.com/rust-lang/rust/pull/153563>`_
+
+  - Lints are outside the scope of the FLS
+
+- `Stabilize C-variadic function definitions <https://github.com/rust-lang/rust/pull/155697>`_
+
+  New sections:
+
+  - :ref:`fls_mtPH3Q90xNwE`
+
+  Moved sections:
+
+  - :ref:`fls_hffpo88r61rh`
+
+  Changed sections:
+
+  - :ref:`fls_yztwtek0y34v`
+
+  New syntax:
+
+  - :s:`FunctionParameterCore`
+  - :s:`FunctionPointerTypeParameterCore`
+
+  Changed syntax:
+
+  - :s:`FunctionParameter`
+  - :s:`FunctionPointerTypeParameter`
+  - :s:`FunctionPointerTypeParameterList`
+
+  Removed syntax:
+
+  - :s:`FunctionParameterPattern`
+  - :s:`FunctionParameterVariadicPart`
+
+  New paragraphs:
+
+  - :p:`fls_mDruvhyJnDEe`
+  - :p:`fls_thrgzVT7Nz7j`
+  - :p:`fls_yTbnDrxz1jfN`
+  - :p:`fls_xhWVYxPqnJ7h`
+  - :p:`fls_CcnCxJoQJGg1`
+  - :p:`fls_pquTAwmZENdh`
+  - :p:`fls_MoJFg4StLGwF`
+  - :p:`fls_cNcLhlgFbpcb`
+  - :p:`fls_gHhCHlxtxCGU`
+  - :p:`fls_6nQha8qMCr1K`
+  - :p:`fls_srbY4Ilm0u2E`
+  - :p:`fls_BbWdVLQPgopI`
+  - :p:`fls_KNUfWkJIwegC`
+
+  Moved paragraphs:
+
+  - :p:`fls_5loqzajiz34m`
+  - :p:`fls_cyxk12wuicml`
+  - :p:`fls_l88r9fj82650`
+  - :p:`fls_o4uSLPo00KUg`
+  - :p:`fls_icdzs1mjh0n4`
+  - :p:`fls_OR85NVifPwjr`
+  - :p:`fls_4s2IdfYDzPrX`
+  - :p:`fls_ZJJppPfiJRou`
+  - :p:`fls_jOyZh9ujWWHQ`
+  - :p:`fls_Xdr0bFwxhWiB`
+  - :p:`fls_DpTFEHZAABdD`
+  - :p:`fls_b7FTlWfnX2OI`
+  - :p:`fls_6urL6fZ5cpaA`
+  - :p:`fls_TMOzb6cYIOlH`
+  - :p:`fls_eHPWHrvs7ETl`
+  - :p:`fls_mjCrvmikm58M`
+  - :p:`fls_4EUb9zFatZ97`
+  - :p:`fls_4B4B5FIqAes9`
+
+  Changed paragraphs:
+
+  - :p:`fls_vkz8t751gfhk`
+  - :p:`fls_ddg0u5lej74x`
+  - :p:`fls_rcERq1PfKPJI`
+  - :p:`fls_g09jhukl0ez2`
+  - :p:`fls_d00wni4edi8f`
+  - :p:`fls_0Athv8KFA5FO`
+  - :p:`fls_djlglv2eaihl`
+  - :p:`fls_4dje9t5y2dia`
+  - :p:`fls_8ltVLtAfvy0m`
+  - :p:`fls_v24ino4hix3m`
+  - :p:`fls_qwchgvvnp0qe`
+  - :p:`fls_w00qi1gx204e`
+  - :p:`fls_m7tu4w4lk8v`
+  - :p:`fls_rdu4723vp0oo`
+  - :p:`fls_9div9yusw64h`
+  - :p:`fls_yfm0jh62oaxr`
+  - :p:`fls_nUADhgcfvvGC`
+  - :p:`fls_gu3331rmv2ho`
+  - :p:`fls_u8lifqig90gq`
+  - :p:`fls_sas3ahcshnrh`
+  - :p:`fls_gE9VC8JXrl1N`
+  - :p:`fls_pjil71kk0r25`
+
+  Removed paragraphs:
+
+  - :p:`fls_juob30rst11r`
+
+  New glossary entries:
+
+  - :t:`C-variadic function`
+  - :t:`external block function`
+  - :t:`naked function`
+  - :t:`variadic function`
+  - :t:`variadic parameter`
+
+  Changed clossary entries:
+
+  - :t:`external block`
+  - :t:`external function`
+  - :t:`external function item type`
+  - :t:`Foreign Function Interface`
+  - :t:`variadic part`
+
+- `Trait methods are now resolved on an adjusted never type (producing a FCW) <https://github.com/rust-lang/rust/pull/156047>`_
+
+  - Bug fix in the compiler without a corresponding language change.
+
+- `Coerce from inference variables to trait objects if the inference variable is related via subtyping to a type that is known to be 'Sized' <https://github.com/rust-lang/rust/pull/157820>`_
+
+  - This adjusts interaction with an unstable language feature, and unstable features are outside the scope of FLS.
+
+- `Stabilize '#[my_macro] mod foo;' <https://github.com/rust-lang/rust/pull/157857>`_
+
+  New paragraphs:
+
+  - :p:`fls_TFDKS0Nl3Rwh`
+  - :p:`fls_yJma4E9orknX`
+
+- `Fix the 'overflowing_literals' lint with repeated negation <https://github.com/rust-lang/rust/pull/158302>`_
+
+  - Lints are outside the scope of the FLS
+
+- `Add POSIX symbols to the 'invalid_runtime_symbol_definitions' and 'suspicious_runtime_symbol_definitions' lints <https://github.com/rust-lang/rust/pull/158522>`_
+
+  - Lints are outside the scope of the FLS
+
+- `Lint unused '#[path]' attributes on inline modules <https://github.com/rust-lang/rust/pull/158835>`_
+
+  - Lints are outside the scope of the FLS
+
+- `Enable 'unreachable_cfg_select_predicates' lint as part of 'unused' lint group <https://github.com/rust-lang/rust/pull/159179>`_
+
+  - Lints are outside the scope of the FLS
+
+- `Stabilize passing 128-bit integers via vector registers with 'asm!' on x86 <https://github.com/rust-lang/rust/pull/159525>`_
+
+  Changed paragraphs:
+
+  - :p:`fls_tubmavru8wvn`
+  - :p:`fls_b1xi3u9k4pdl`
+  - :p:`fls_i9ds6724tv20`
+
+- `Macros that expand to a semicolon now produce a warning lint even when the macro comes from another crate <https://github.com/rust-lang/rust/issues/160029>`_
+
+  - Lints are outside the scope of the FLS
+
+- `Explicitly document that some allocations are allowed to grow in-place (but none are allowed to shrink) <https://github.com/rust-lang/rust/pull/159729>`_
+
+  - Details of conforming tools are outside the scope of the FLS
+
+- `We now guarantee that the contents of an UnsafeCell can be accessed without going through 'get' <https://github.com/rust-lang/rust/pull/159730>`_
+
+  - The Rust Standard Library is outside the scope of the FLS.
+
+- `Stabilize the ability to use '#[unsafe(naked)' functions to define C-variadic functions '#![feature(c_variadic_naked_functions)]' <https://github.com/rust-lang/rust/pull/159746>`_
+
+  New paragraphs:
+
+  - :p:`fls_88A3TSNtfaZw`
+
+- `Warn if an invalid 'doc' attribute is used on a macro invocation <https://github.com/rust-lang/rust/pull/161003>`_
+
+  - Diagnostics are outside the scope of the FLS
+
+- `Infer anonymous lifetimes in the types of associated consts as 'static <https://github.com/rust-lang/rust/pull/156508>`_
+
+  Removed paragraph: :p:`fls_37udexenqv3p`
+
+  Changed paragraph: :p:`fls_sA4Lqc5o6cX3`
+
+FLS maintenance
+---------------
+
+- Fix definition of "trait bound", changing paragraph  :p:`fls_knut10hoz6wc`.
+
+- Further restrict what a variadic function is, changing paragraph :p:`fls_icdzs1mjh0n4`.
+
+- Clarify distinction between :t:`[external function]s` and :t:`[external block function]s`.
+
+- Remove the term "indirection", and associated derivatives
+
+  Changed glossary entries:
+
+  - :t:`dangling`
+  - :t:`fat pointer type`
+  - :t:`function pointer type`
+  - :t:`pointer type`
+  - :t:`raw pointer type`
+  - :t:`reference type`
+  - :t:`thin pointer type`
+
+  Removed glossary entries:
+
+  - indirection type
+
+  Changed paragraphs:
+
+  - :p:`fls_jrohsv7hx7yw`
+  - :p:`fls_3qI8FXMsyk0f`
+  - :p:`fls_rpbhr0xukbx9`
+  - :p:`fls_twhq24s8kchh`
+  - :p:`fls_15zdiqsm1q3p`
+  - :p:`fls_ozYgHEHFTT5c`
+
+  Moved paragraphs:
+
+  - :p:`fls_1kg1mknf4yx7`
+  - :p:`fls_v2wrytr3t04h`
+  - :p:`fls_5dd7icjcl3nt`
+  - :p:`fls_B0SMXRqQMS1E`
+  - :p:`fls_hbn1l42xmr3h`
+  - :p:`fls_g1iYVw7upBnH`
+  - :p:`fls_8gpvNJfVlyaD`
+  - :p:`fls_KcI6yK0P8Onn`
+  - :p:`fls_52thmi9hnoks`
+  - :p:`fls_bYWfGDAQcWfA`
+  - :p:`fls_c2Guy3fPYaUV`
+  - :p:`fls_hrum767l6dte`
+  - :p:`fls_k6ues2936pjq`
+  - :p:`fls_csdjfwczlzfd`
+  - :p:`fls_ezh8aq6fmdvz`
+  - :p:`fls_jriT46yWgIR0`
+  - :p:`fls_VWUlxTy0QF9d`
+  - :p:`fls_kaPNJ7iIHPro`
+  - :p:`fls_5MkKtNL9oCsL`
+  - :p:`fls_1NJhTBN1D2qv`
+  - :p:`fls_wnJmQYT7iKQf`
+  - :p:`fls_ffh8mAkebORJ`
+  - :p:`fls_c3DaCLQEBpYQ`
+
+  New paragraphs:
+
+  - :p:`fls_Im7miUSS87xs`
+  - :p:`fls_aQgOFrzAhdsC`
+
+  Changed sections:
+
+  - :ref:`fls_3i4ou0dq64ny`
+
+  Moved sections:
+
+  - :ref:`fls_xztr1kebz8bo`
+  - :ref:`fls_Dqk4eIvxHloY`
+
+  New sections:
+
+  - :ref:`fls_xOuhiItK1hK0`
+  - :ref:`fls_qPWQnNXH52R3`
+  - :ref:`fls_phgP8YIwpXpi`
+
+Language changes in Rust 1.98.0
+-------------------------------
+
+- `Allow shortening lifetime in CoerceUnsized for &mut <https://github.com/rust-lang/rust/pull/149219>`_
+
+  - The Rust Standard Library is outside the scope of the FLS.
+
+- `Add lint against invalid runtime symbol definitions <https://github.com/rust-lang/rust/pull/155521>`_
+
+  - Lints are outside the scope of the FLS.
+
+- `Lint on core::ffi::c_void as a return type <https://github.com/rust-lang/rust/pull/156379>`_
+
+  - Lints are outside the scope of the FLS.
+
+Language changes in Rust 1.97.0
+-------------------------------
+
+- `Consider 'Result<T, Uninhabited>' and 'ControlFlow<Uninhabited, T>' to be equivalent to 'T' for must use lint <https://github.com/rust-lang/rust/pull/148214>`_
+
+  - Lints are outside the scope of the FLS.
+
+- `Add allow-by-default 'dead_code_pub_in_binary' lint for unused pub items in binary crates <https://github.com/rust-lang/rust/pull/149509>`_
+
+  - Lints are outside the scope of the FLS.
+
+- `Stabilize the 'div32', 'lam-bh', 'lamcas', 'ld-seq-sa' and 'scq' target features <https://github.com/rust-lang/rust/pull/154510>`_
+
+  - The target, LoongArch, is outside the scope of the FLS
+
+- `Stabilize 'cfg(target_has_atomic_primitive_alignment)' <https://github.com/rust-lang/rust/pull/155006>`_
+
+  - Configuration options are environment-specific and not exhaustive
+
+- `Allow trailing 'self' in imports in more cases <https://github.com/rust-lang/rust/pull/155137>`_
+
+  Changed paragraphs:
+
+  - :p:`fls_uSajfdSsbxna`
+  - :p:`fls_2bkcn83smy2y`
+  - :p:`fls_ar03D5rxjzy0`
+
+FLS maintenance
+---------------
+
+New paragraph: :p:`fls_oRdi3KXFbJcR`
+
 Language changes in Rust 1.96.0
 -------------------------------
 
@@ -49,10 +486,6 @@ Language changes in Rust 1.95.0
 
   Changed syntax: :s:`MatchArmGuard`
 
-  The FLS models the Rust 2021 syntax accepted by stable :t:`rustc` 1.95.0.
-  It does not add the Rust Reference's attribute position before a guard
-  ``let`` pattern because attributes remain unstable in that position.
-
   New syntax:
 
   - :s:`MatchArmGuardChain`
@@ -76,7 +509,7 @@ Language changes in Rust 1.95.0
 
   - :t:`let binding`
 
-  Changed existing paragraphs:
+  Changed paragraphs:
 
   - :p:`fls_72JHo343O7jp`
   - :p:`fls_6bwTtGKb7ba7`
@@ -130,7 +563,6 @@ Language changes in Rust 1.95.0
   - :p:`fls_Gc5RpT8nYvQm`
   - :p:`fls_Nw2KxL7qVmRs`
   - :p:`fls_Rh9TsD4vQpLm`
-  - :p:`fls_8Vrz9SNfjSh7`
   - :p:`fls_X4y3QltM208J`
   - :p:`fls_vQ3tHg9XmDkF`
   - :p:`fls_Td7McP9rQxVn`
@@ -195,7 +627,7 @@ Language changes in Rust 1.95.0
   - :t:`well-formed pointer`
 
   Changed glossary entries:
-  
+
   - :t:`pointer type`
   - :t:`raw pointer`
 
@@ -285,7 +717,7 @@ Language changes in Rust 1.94.0
 
 - `Stabilize additional 29 RISC-V target features including large portions of the RVA22U64 / RVA23U64 profiles <https://github.com/rust-lang/rust/pull/145948>`_
 
-  - The target is outside the scope of the FLS.
+  - These are documented in section :ref:`fls_EysBVZQZxgso`
 
 - `Add warn-by-default unused_visibilities lint for visibility on const _ declarations <https://github.com/rust-lang/rust/pull/147136>`_
 

@@ -143,6 +143,7 @@ Lexical Elements, Separators, and Punctuation
      | $$#$$
      | $$$$$
      | $$?$$
+     | $$~$$
 
    Delimiter ::=
        $${$$
@@ -202,6 +203,7 @@ A :dt:`simple punctuator` is one of the following special characters:
    $$#$$
    $$$$$
    $$?$$
+   $$~$$
    $${$$
    $$}$$
    $$[$$
@@ -404,6 +406,9 @@ The following names are used when referring to :t:`[punctuator]s`:
    * - :dp:`fls_8ywv8gftsfr1`
      - ``?``
      - Question mark
+   * - :dp:`fls_2NsO0ukGQ8Zx`
+     - ``~``
+     - Tilde
    * - :dp:`fls_hsn6zc29ifyx`
      - ``{``
      - Left curly brace
@@ -1117,11 +1122,7 @@ characters 0x09 (horizontal tabulation), 0x0A (new line), 0x0D (carriage
 return), 0x27 (apostrophe), and 0x5c (reverse solidus).
 
 :dp:`fls_5v9gx22g5wPm`
-A :ds:`UnicodeEscape` starts with a ``\u{`` literal, followed by 1 to 6
-instances of a :s:`HexadecimalDigit`, inclusive, followed by a ``}`` character.
-It can represent any :t:`Unicode` codepoint between U+00000 and U+10FFFF,
-inclusive, except :t:`Unicode` surrogate codepoints, which exist between
-the range of U+D800 and U+DFFF, inclusive.
+A :ds:`UnicodeEscape` starts with a ``\u{`` literal, followed by 1 to 6 instances of a :s:`HexadecimalDigit`, inclusive, each of which may be followed by any number of characters 0x5F (low line), followed by a ``}`` character. It can represent any :t:`Unicode` codepoint between U+00000 and U+10FFFF, inclusive, except :t:`Unicode` surrogate codepoints, which exist between the range of U+D800 and U+DFFF, inclusive.
 
 .. rubric:: Legality Rules
 
@@ -1140,6 +1141,7 @@ The :t:`type` of a :t:`character literal` is :c:`char`.
    '\t'
    '\x1b'
    '\u{1F30}'
+   '\u{1_F30}'
 
 .. _fls_boyhlu5srp6u:
 
@@ -1186,8 +1188,7 @@ A :ds:`SimpleStringCharacter` is any :t:`Unicode` character except characters
 0x0D (carriage return), 0x22 (quotation mark), and 0x5C (reverse solidus).
 
 :dp:`fls_wawtu6j3fiqn`
-:ds:`StringContinuation` is the character sequence 0x5C 0x0A (reverse solidus,
-new line).
+:ds:`StringContinuation` is the character sequence 0x5C 0x0A (reverse solidus, new line), followed by the maximal sequence consisting of any of the following characters: 0x09 (horizontal tabulation), 0x0A (new line), 0x0D (carriage return), or 0x20 (space).
 
 .. rubric:: Legality Rules
 
@@ -1536,6 +1537,7 @@ Weak Keywords
 
    WeakKeyword ::=
        $$macro_rules$$
+     | $$raw$$
      | $$'static$$
      | $$union$$
      | $$safe$$
@@ -1549,6 +1551,9 @@ context.
 :dp:`fls_bl55g03jmayf`
 Word ``macro_rules`` acts as a :t:`keyword` only when used in the context of a
 :s:`MacroRulesDefinition`.
+
+:dp:`fls_lJbhMZvQcuQh`
+Word ``raw`` acts as a :t:`keyword` only when used in the context of a :s:`RawBorrowExpression`.
 
 :dp:`fls_c354oryv513p`
 Word ``'static`` acts as a :t:`keyword` only when used in the context of a
